@@ -1,0 +1,10 @@
+whoami // to check currently which user you are
+who // to check the default user
+adduser username // to create the user
+useradd username // user home dir will not be created
+exit // to exit the user
+userdel username // towill be be deleted but not home dir
+userdel -r username // will delete user home dir
+cat/etc/passwd // to list the user
+id username // to check the id of user
+sydo su-
