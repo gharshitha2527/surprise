@@ -1,0 +1,15 @@
+1.File permission
+----> Entities
+   1.User/owner(u)
+   2.group (g)
+   3.others (o)
+----> Access permission
+   1.read(r)
+   2.write(w)
+   3.execute(x)
+------> to check file/folder : ls -l
+------> to change file/folder : chmod permission filename/foldername
+------> Symbolic representation of entities
+reed --> r 4
+write --> w 2
+execute -->x 1 
