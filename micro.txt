@@ -1,0 +1,10 @@
+git branch branchname
+git switch branchname // git checkout branchname
+(to list no of branchs)
+git branch
+git branch -r
+git branch -a
+//deleting the branch
+git branch -d branchname
+git branch -D branchname
+// git merge branchname
