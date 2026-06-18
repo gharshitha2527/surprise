@@ -1,0 +1,8 @@
+git init
+git config --godal user.name username // git config user.name username
+git config --godal user.email email // git config user.email email
+git add . // git add filename
+git status
+git commit -m msg
+git remote add origin url
+git push origin branchname
